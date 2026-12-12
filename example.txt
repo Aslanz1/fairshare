@@ -1,0 +1,10 @@
+# Example: three flatmates in Ankara, one month
+member Ali Sara Reza
+expense "Rent, December" 24000 Ali
+expense "Electricity" 1350 Sara
+expense "Internet" 450 Reza
+expense "Groceries" 3200 Sara percent Ali=30,Sara=30,Reza=40
+expense "Dinner at Kızılay" 1500 Reza split Sara,Reza
+expense "Taxi from AŞTİ" 300 Ali exact Ali=100,Sara=200
+balances
+settle
